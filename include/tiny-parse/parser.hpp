@@ -19,6 +19,7 @@
 
 #include "result.hpp"
 #include "../../src/option.hpp"
+#include "../../src/types.hpp"
 
 namespace tiny_parse
 {

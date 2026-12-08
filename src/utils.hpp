@@ -16,6 +16,8 @@
 #include <string>
 #include <type_traits>
 
+#include "types.hpp"
+
 namespace tiny_parse
 {
 template <typename T>

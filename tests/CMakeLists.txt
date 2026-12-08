@@ -10,6 +10,7 @@ include(GoogleTest)
 
 add_executable(tiny_parse_tests
         parser_test.cpp
+        ../src/types.hpp
 )
 
 target_link_libraries(tiny_parse_tests

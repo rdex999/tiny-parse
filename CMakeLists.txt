@@ -13,6 +13,7 @@ add_library(tiny_parse STATIC
         src/option.cpp
         src/result.cpp
         src/utils.hpp
+        src/types.hpp
 )
 
 target_include_directories(tiny_parse

@@ -19,6 +19,7 @@
 #include <sys/types.h>
 
 #include "utils.hpp"
+#include "types.hpp"
 
 namespace tiny_parse
 {
